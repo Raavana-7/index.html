@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoExpert Pro - 500 Car DB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1> AutoExpert Pro</h1>
+            <p>Browse 500+ Cars | View Key Stats | Assemble your Dream Garage</p>
+        </header>
+
+        <!-- 1. SEARCH -->
+        <div class="card">
+            <h2> Search through the 500 cars</h2>
+            <input type="text" id="searchInput" placeholder="Enter e.g. Toyota, Mercedes, Ford etc.">
+            <button onclick="searchCar()">Find Car</button>
+            <div id="searchResult"></div>
+        </div>
+
+        <!-- 2. DREAM GARAGE -->
+        <div class="card">
+            <h2> My Dream Garage (<span id="garageCount">0</span>)</h2>
+            <div id="garageList"></div>
+        </div>
+
+        <!-- 3. COMPARE CARS -->
+        <div class="card">
+            <h2> Compare any 2 of the 500 cars</h2>
+            <div class="compare-row">
+                <select id="car1Select"></select>
+                <select id="car2Select"></select>
+            </div>
+            <button onclick="compareCars()">Show Comparisons</button>
+            <div id="compareResult"></div>
+        </div>
+    </div>
+
+    <!-- Script containing database and functionality -->
+    <script src="script.js"></script>
+</body>
+
+</html>
